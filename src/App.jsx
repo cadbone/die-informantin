@@ -6,6 +6,7 @@ import Home from "./pages/Home";
 import News from "./pages/News";
 import Article from "./pages/Article";
 import Impressum from "./pages/Impressum";
+import Datenschutz from "./pages/Datenschutz";
 
 function Layout({ children }) {
   const [scrolled, setScrolled] = useState(false);
@@ -62,6 +63,14 @@ export default function App() {
           element={
             <Layout>
               <Impressum />
+            </Layout>
+          }
+        />
+        <Route
+          path="/datenschutz"
+          element={
+            <Layout>
+              <Datenschutz />
             </Layout>
           }
         />

@@ -169,7 +169,7 @@ function AboutSection() {
               style={{ background: "#e63946", opacity: 0.15 }}
             />
             <img
-              src="https://images.unsplash.com/photo-1504711434969-e33886168d6c?w=600&h=450&fit=crop"
+              src="/images/journalistin.avif"
               alt="Journalistin bei der Arbeit"
               className="relative rounded-2xl w-full object-cover shadow-2xl"
               style={{ height: "420px" }}
@@ -412,7 +412,7 @@ function ContactSection() {
               {[
                 {
                   label: "Instagram",
-                  href: "https://instagram.com/dieinformantin",
+                  href: "https://www.instagram.com/dieinformantin?igshid=ws6rwt70n7kt",
                   icon: (
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                       <rect x="2" y="2" width="20" height="20" rx="5" />
@@ -422,8 +422,8 @@ function ContactSection() {
                   ),
                 },
                 {
-                  label: "Twitter",
-                  href: "https://twitter.com/DInformantin",
+                  label: "X",
+                  href: "https://x.com/DInformantin",
                   icon: (
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />

@@ -17,6 +17,11 @@ dist-ssr
 .env.local
 .env.production
 
+# Sanity Studio
+studio/.sanity
+studio/node_modules
+studio/dist
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
